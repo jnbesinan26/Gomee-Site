@@ -13,7 +13,7 @@
           <div
             v-for="feature in features"
             :key="feature.title"
-            class="col-12 col-sm-6 col-md-6 col-lg-3"
+            class="col-12 col-sm-6 col-md-6 col-lg-4"
           >
             <q-card class="feature-card full-height">
               <q-card-section class="text-center">
@@ -47,7 +47,7 @@
           <div class="row">
             <div class="col-12 col-sm-6 col-md-6">
               <q-list>
-                <q-item v-for="benefit in storeBenefits.slice(0, 3)" :key="benefit">
+                <q-item v-for="benefit in storeBenefits.slice(0, 2)" :key="benefit">
                   <q-item-section avatar>
                     <q-icon name="check_circle" color="primary" />
                   </q-item-section>
@@ -59,7 +59,7 @@
             </div>
             <div class="col-12 col-sm-6 col-md-6">
               <q-list>
-                <q-item v-for="benefit in storeBenefits.slice(3)" :key="benefit">
+                <q-item v-for="benefit in storeBenefits.slice(2)" :key="benefit">
                   <q-item-section avatar>
                     <q-icon name="check_circle" color="primary" />
                   </q-item-section>
@@ -93,12 +93,6 @@ const features = [
       'Chat directly with store owners in real-time and build meaningful relationships with local vendors.',
   },
   {
-    icon: 'eva-calendar-outline',
-    title: 'Make Reservations',
-    description:
-      'Book appointments and reserve services with just a few taps. No more waiting in lines.',
-  },
-  {
     icon: 'eva-heart-outline',
     title: 'Support Local Business',
     description:
@@ -108,11 +102,8 @@ const features = [
 
 const storeBenefits = [
   'Showcase your store to nearby customers',
-  'Manage customer reservations and appointments',
   'Communicate directly with your customers',
   'Build a loyal local customer base',
-  'Promote special offers and events',
-  'Access detailed analytics and insights',
 ];
 </script>
 

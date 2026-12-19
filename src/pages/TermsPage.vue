@@ -3,7 +3,7 @@
     <base-container>
       <div class="text-center q-mb-xl">
         <h1 class="text-weight-bold text-primary page-title">Terms of Service</h1>
-        <small class="text-grey-7 page-subtitle">Last updated: January 29, 2026</small>
+        <small class="text-grey-7 page-subtitle">Last updated: March 26, 2027</small>
       </div>
 
       <legal-section title="Terms of Service Summary">
@@ -11,8 +11,8 @@
           <p class="text-weight-medium text-italic">
             These Terms of Service govern your use of GOMEE. By creating an account and using the
             App, you agree to follow these rules, respect other users, and abide by applicable laws.
-            Vendors agree to provide accurate business information and honor reservations.
-            Subscription and payment terms are handled via the App Store or Google Play Store.
+            Vendors agree to provide accurate business information. The App is free to use, and no
+            paid features are sold at present.
           </p>
         </div>
       </legal-section>
@@ -32,13 +32,16 @@
           Our App provides the following features:
         </p>
         <ul>
-          <li>Discover and navigate to local businesses using GPS and mapping services</li>
-          <li>Make reservations and bookings with vendors</li>
-          <li>Communicate with vendors through in-app messaging</li>
-          <li>View business information, images, and reviews</li>
-          <li>Leave reviews and ratings for businesses</li>
-          <li>Bookmark favorite businesses</li>
-          <li>For vendors: create business profiles, manage reservations, and promote services</li>
+          <li>Discover nearby businesses on a map using your location</li>
+          <li>
+            View business information such as category, opening hours, contact number, and items
+          </li>
+          <li>Browse the map without signing in</li>
+          <li>
+            Communicate with vendors through in-app messaging, as a guest or with a Google account
+          </li>
+          <li>Block accounts and report stores</li>
+          <li>For vendors: set up a store, manage its details, and chat with customers</li>
         </ul>
       </legal-section>
 
@@ -49,7 +52,12 @@
           information from children under 13. We encourage parents to monitor their children's use
           of mobile applications.
         </p>
-        <p>When you create an account, you agree to:</p>
+        <p>
+          You can browse the map without signing in. To message a store, you can use guest access
+          (no registration required) or a Google account. Setting up a store requires signing in
+          with Google, and each Google account can have one store. When you sign in or use the App,
+          you agree to:
+        </p>
         <ul>
           <li>Provide accurate, complete, and current information</li>
           <li>Maintain the security of your account credentials</li>
@@ -78,7 +86,6 @@
         <p>If you operate as a vendor using GOMEE, you additionally agree to:</p>
         <ul>
           <li>Provide accurate business information, hours, and contact details</li>
-          <li>Honor reservations made through the platform</li>
           <li>Respond to customer messages in a timely and professional manner</li>
           <li>Maintain appropriate licenses and permits for your business</li>
           <li>Comply with all applicable business laws and regulations</li>
@@ -88,27 +95,18 @@
 
       <legal-section title="Location Services and Privacy">
         <p>
-          Our App requires location access to provide core functionality including finding nearby
-          businesses and navigation. Your location data usage is governed by our Privacy Policy. You
-          can control location permissions in your device settings, but disabling location access
-          may limit app functionality.
+          Our App requires location access to find nearby businesses. Your location data usage is
+          governed by our Privacy Policy. You can control location permissions in your device
+          settings, but disabling location access may limit app functionality.
         </p>
       </legal-section>
 
       <legal-section title="Subscriptions and Payments">
-        <p>Some features may require a subscription or payment:</p>
-        <ul>
-          <li>Subscriptions are managed through Apple App Store or Google Play Store</li>
-          <li>Subscription terms and pricing are displayed at the time of purchase</li>
-          <li>
-            You are responsible for managing your subscription through your device's app store
-          </li>
-          <li>
-            Refunds are subject to the app store's refund policies - please refer to Apple App Store
-            or Google Play Store refund policies for details
-          </li>
-          <li>Subscription renewals and cancellations are handled directly by the app store</li>
-        </ul>
+        <p>
+          No paid features are sold in the App at present. Any existing subscription is managed
+          through the Apple App Store or Google Play Store, including cancellations and refunds. If
+          we offer paid features in the future, the price and terms will be shown before you buy.
+        </p>
       </legal-section>
 
       <legal-section title="Content and Intellectual Property">
@@ -138,9 +136,20 @@
 
       <legal-section title="Account Termination">
         <p>
-          We may suspend or terminate your account at any time for violation of these Terms or for
-          any other reason. You may delete your account at any time through the App settings. Upon
-          termination, your right to use the App will cease immediately.
+          We may suspend or terminate your account or store at any time for violation of these Terms
+          or for any other reason. Upon termination, your right to use the App will cease
+          immediately. You can check your account's status in Menu &gt; Privacy &amp; Safety &gt; Status.
+        </p>
+        <p>
+          If someone misuses the App, you can block them from the chat. You can report a store from
+          its profile, or email support@gomee.app about a message or a person.
+        </p>
+        <p>
+          You may delete your account at any time in Menu &gt; Settings. Your account will be
+          deactivated and scheduled for deletion. If you would like your account and associated data
+          deleted sooner, please contact support@gomee.app. If you use Google, you can sign back in
+          to restore it before it is deleted. Guest accounts cannot be restored, and logging out of
+          a guest account ends it.
         </p>
       </legal-section>
 

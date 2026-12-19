@@ -3,16 +3,16 @@
     <base-container>
       <div class="text-center q-mb-xl">
         <h1 class="text-weight-bold text-primary q-mb-none">Privacy Policy</h1>
-        <small class="text-grey-7">Last updated: January 29, 2026</small>
+        <small class="text-grey-7">Last updated: March 26, 2027</small>
       </div>
 
       <legal-section title="Privacy Policy Summary">
         <div class="q-pa-md bg-grey-3 rounded-borders q-mb-md">
           <p class="text-italic">
             Gomee collects account information, messages, location data, and technical information
-            to provide navigation, vendor discovery, and messaging features. Your data is protected
-            with industry-standard security measures and is not sold to third parties. You can
-            control your privacy settings and delete your account at any time.
+            to show nearby stores and provide messaging. Your data is encrypted in transit and is
+            not sold to third parties. You can update your profile and delete your account at any
+            time.
           </p>
         </div>
       </legal-section>
@@ -22,7 +22,7 @@
           Gomee ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy
           explains how we collect, use, disclose, and safeguard your information when you use our
           Gomee mobile application ("App") and related services. The App connects consumers with
-          local vendors through location-based services, messaging, and navigation features.
+          local vendors through a map of nearby stores and in-app messaging.
         </p>
         <p>
           By using our App, you agree to the collection and use of information in accordance with
@@ -35,37 +35,59 @@
         <p>We collect information you provide directly to us:</p>
         <ul>
           <li>
-            <strong>Account Information:</strong> Name, email address, and password when you create
-            an account
+            <strong>Account Information (Google Sign-In):</strong> When you sign in with Google, we
+            save your name and email address. Google also provides your profile picture to our
+            sign-in service
           </li>
           <li>
-            <strong>Profile Information:</strong> Profile pictures, account preferences (dark mode,
-            vendor mode, public profile settings)
+            <strong>Guest Access:</strong> You can browse the map without signing in, and message
+            stores by choosing guest access. A display name such as Guest_1234 is generated
+            automatically — no email or password is required
           </li>
           <li>
-            <strong>Communication Data:</strong> Messages and image attachments sent through our
-            in-app chat system between users and vendors
+            <strong>Profile Information:</strong> The name and profile picture you set in the App
           </li>
           <li>
-            <strong>Business Information:</strong> For vendor accounts - business name, description,
-            location coordinates, contact information, operating hours, and business images (banner,
-            profile, gallery)
+            <strong>Communication Data:</strong> Messages and photos sent through our in-app chat
+            between users and vendors
           </li>
           <li>
-            <strong>Subscription Information:</strong> Subscription status and entitlements managed
-            through Apple App Store and Google Play Store
+            <strong>Business Information:</strong> For stores - name, category, description, map
+            location, street address, contact number, opening hours, images (banner and logo), and
+            an Items list (up to 20 items, each with a title and a photo)
+          </li>
+          <li>
+            <strong>Safety Information:</strong> Accounts you block, and stores you report with the
+            reason you choose or describe
+          </li>
+          <li>
+            <strong>Subscription Information:</strong> Nothing is sold in the App at present. On
+            mobile, our subscription provider still receives your internal Gomee ID, and would show
+            us the status of any existing subscription
           </li>
         </ul>
+
+        <p>
+          Some information from features we have removed may still be stored, such as reservations,
+          reviews, bookmarks, store promotions, store gallery images, custom map markers, and store
+          verification documents (business permits and registrations, and government IDs). Email
+          support@gomee.app to ask us to delete yours.
+        </p>
 
         <h4>Location Information</h4>
         <ul>
           <li>
-            <strong>Current Location:</strong> Real-time GPS coordinates to provide navigation, find
-            nearby businesses, and enable location-based features
+            <strong>Current Location:</strong> Real-time GPS coordinates, used to show your position
+            on the map and to look up nearby stores through Firebase. We do not save your GPS
+            position to your account
           </li>
           <li>
-            <strong>Movement Detection:</strong> Basic movement tracking to update your location
-            when you've moved significantly (used to refresh nearby business searches)
+            <strong>Movement Detection:</strong> The App checks when you've moved far enough to
+            refresh the nearby stores
+          </li>
+          <li>
+            <strong>Store Location:</strong> If you set up a store, the location you choose for it
+            is saved and is public
           </li>
         </ul>
 
@@ -76,12 +98,12 @@
             compatibility purposes
           </li>
           <li>
-            <strong>Push Notification Tokens:</strong> Device tokens to send you relevant
-            notifications about messages and reservations
+            <strong>Device Identifier:</strong> A random ID generated by the App and saved with your
+            account
           </li>
           <li>
-            <strong>Error Logs:</strong> Sanitized error information for debugging app issues
-            (sensitive information is automatically removed)
+            <strong>Push Notification Tokens:</strong> On mobile, a device token used to send you
+            notifications about new messages
           </li>
         </ul>
       </legal-section>
@@ -91,30 +113,20 @@
 
         <h4>Core App Functionality</h4>
         <ul>
-          <li>Provide navigation and location-based services using GPS and Mapbox</li>
-          <li>Connect you with nearby vendors and businesses within your location radius</li>
-          <li>Enable messaging with image attachments between users and vendors</li>
-          <li>Process reservations and bookings with status tracking</li>
-          <li>Maintain user accounts, profiles, and vendor business listings</li>
-          <li>Provide reviews and ratings system for businesses</li>
-          <li>Enable business campaigns and shoutout features</li>
-          <li>Manage bookmarks for favorite businesses</li>
-          <li>Track user online/offline status for real-time features</li>
+          <li>Show your position and nearby stores on the map using GPS and Mapbox</li>
+          <li>Enable messaging with photos between users and vendors</li>
+          <li>Maintain user accounts, profiles, and store listings</li>
+          <li>Show online status, typing, and seen indicators</li>
         </ul>
 
         <h4>Communication and Notifications</h4>
         <ul>
-          <li>
-            Send push notifications about new messages, reservation updates, and review prompts
-          </li>
-          <li>Provide in-app notifications for various activities and system updates</li>
+          <li>Send push notifications about new chat messages on mobile</li>
           <li>Enable real-time messaging and status updates</li>
-          <li>Send subscription and app-related notifications</li>
         </ul>
 
         <h4>Service Improvement and Security</h4>
         <ul>
-          <li>Debug and fix app issues using sanitized error reports</li>
           <li>Maintain app security and prevent abuse</li>
           <li>Comply with legal obligations and enforce our Terms of Service</li>
         </ul>
@@ -126,38 +138,48 @@
         <h4>With Other Users</h4>
         <ul>
           <li>
-            Your profile information (name, profile picture) and messages are visible to vendors you
-            communicate with
+            Your profile information (name, profile picture), online status, and messages are
+            visible to the people you chat with
           </li>
-          <li>Your reviews and ratings are publicly visible on business profiles</li>
           <li>
-            Vendor business information (name, description, images, location, hours, contact info)
-            is publicly visible to help users find services
+            When someone opens your store, or a store you messaged opens your chat, the App loads
+            your account record. It can include your email address and device identifier, although
+            the App does not display them
           </li>
-          <li>Reservation information is shared between you and the relevant vendor</li>
+          <li>
+            Store information (name, category, description, images, items, location, street address,
+            hours, contact number) and the owner's online status may be publicly accessible, even
+            where the App does not currently display it
+          </li>
+          <li>Deleting a message hides it for everyone in the chat, but we keep the record</li>
         </ul>
 
         <h4>Service Providers</h4>
         <p>We share information with third-party service providers who help us operate our App:</p>
         <ul>
           <li>
-            <strong>Firebase (Google):</strong> User authentication, location data storage, push
-            notification tokens, and user online/offline status
+            <strong>Firebase (Google):</strong> User authentication, store map locations, nearby
+            store lookups, and user online/offline status
           </li>
           <li>
-            <strong>Supabase:</strong> Primary database for user accounts, business listings,
-            reservations, messages, reviews, and real-time functionality
+            <strong>Supabase:</strong> Primary database for user accounts, store listings, messages,
+            blocks, reports, and real-time functionality
           </li>
           <li>
-            <strong>Mapbox:</strong> Mapping, navigation, geocoding, and location-based services
+            <strong>Mapbox:</strong> Maps, and location search when setting a store's location.
+            Mapbox receives map requests, which can reveal the area you are viewing
           </li>
           <li>
-            <strong>RevenueCat:</strong> In-app purchase and subscription management (integrates
-            with Apple App Store and Google Play Store)
+            <strong>Backblaze B2:</strong> File storage for profile pictures, store images, and chat
+            photos. Files open through links, and anyone who has a link can open the file
           </li>
           <li>
-            <strong>Backblaze B2:</strong> Secure file storage for profile pictures, business
-            images, and message attachments
+            <strong>OneSignal:</strong> Push notifications on mobile. OneSignal receives your
+            internal user ID, your device push token, and the sender's name and message text
+          </li>
+          <li>
+            <strong>RevenueCat:</strong> Subscription management on mobile. It receives your
+            internal Gomee ID, although nothing is sold in the App at present
           </li>
         </ul>
 
@@ -185,9 +207,8 @@
         </p>
         <ul>
           <li>Show your current position on the map</li>
-          <li>Find nearby businesses and vendors</li>
-          <li>Provide turn-by-turn navigation</li>
-          <li>Enable location-based notifications and recommendations</li>
+          <li>Find nearby stores and refresh them as you move</li>
+          <li>Set your store's location, if you choose to use your current location</li>
         </ul>
         <p>
           <strong
@@ -198,13 +219,10 @@
       </legal-section>
 
       <legal-section title="Data Security and Storage">
-        <p>We implement industry-standard security measures to protect your information:</p>
+        <p>We take these measures to protect your information:</p>
         <ul>
-          <li>Data encryption in transit and at rest</li>
-          <li>Secure authentication systems</li>
-          <li>Regular security audits and monitoring</li>
-          <li>Limited access to personal information on a need-to-know basis</li>
-          <li>Secure cloud infrastructure with enterprise-grade security</li>
+          <li>Data is encrypted in transit</li>
+          <li>Sign-in is handled by Google, so we never receive your Google password</li>
         </ul>
         <p>
           However, no system is 100% secure. We cannot guarantee the absolute security of your
@@ -221,29 +239,40 @@
           <li>To resolve disputes and enforce our agreements</li>
         </ul>
         <p>
-          Current location coordinates are stored only as needed for app functionality. We do not
-          maintain extensive location history for analytics purposes.
+          Your GPS position is used live and is not saved to your account, and we do not keep a
+          location history. A store's location is kept with its listing. Deleted messages are hidden
+          from the chat, but the record is kept.
+        </p>
+        <p>
+          When you delete your account, it will be deactivated and scheduled for deletion. If you
+          would like your account and associated data deleted sooner, please contact
+          support@gomee.app. If you use Google, you can sign back in to restore it before it is
+          deleted. Guest accounts cannot be restored, and logging out of a guest account ends it and
+          your access to its chats.
         </p>
       </legal-section>
 
       <legal-section title="Your Rights and Choices">
         <h4>Account Control</h4>
         <ul>
-          <li>Update your profile information (name, profile picture) in app settings</li>
-          <li>Toggle between user and vendor modes</li>
-          <li>Change display preferences (dark mode, public profile visibility)</li>
-          <li>Manage your bookmarks and business listings</li>
-          <li>Control subscription settings through your device's app store</li>
+          <li>Update your name and profile picture in Menu &gt; Settings</li>
+          <li>Update or delete your store in Menu &gt; My Store</li>
+          <li>Switch between your personal account and your store in the Menu</li>
+          <li>Edit or delete your own messages, and delete conversations</li>
+          <li>
+            Block accounts from a chat, and manage blocks and reports in Menu &gt; Privacy &amp;
+            Safety
+          </li>
+          <li>Turn notifications on or off in your device settings</li>
+          <li>Delete your account in Menu &gt; Settings</li>
+          <li>Manage any existing subscription through your device's app store</li>
         </ul>
 
         <h4>Location Settings</h4>
         <ul>
           <li>Enable or disable location access in device settings</li>
           <li>Choose between precise and approximate location sharing</li>
-          <li>
-            App requires location access for core functionality (finding nearby businesses and
-            navigation)
-          </li>
+          <li>The App requires location access to find nearby stores</li>
         </ul>
 
         <h4>Data Rights (where applicable)</h4>
