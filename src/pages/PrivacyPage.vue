@@ -3,7 +3,7 @@
     <base-container>
       <div class="text-center q-mb-xl">
         <h1 class="text-weight-bold text-primary q-mb-none">Privacy Policy</h1>
-        <small class="text-grey-7">Last updated: March 26, 2027</small>
+        <small class="text-grey-7">Last updated: December 30, 2026</small>
       </div>
 
       <legal-section title="Privacy Policy Summary">
