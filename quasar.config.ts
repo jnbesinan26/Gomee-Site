@@ -4,6 +4,7 @@
 import { defineConfig } from '#q-app/wrappers';
 import svgLoader from 'vite-svg-loader';
 import path from 'path';
+import { staticPages } from './scripts/staticPages';
 export default defineConfig((/* ctx */) => {
   return {
     // https://v2.quasar.dev/quasar-cli-vite/prefetch-feature
@@ -60,7 +61,16 @@ export default defineConfig((/* ctx */) => {
       publicPath: '/',
       htmlFilename: 'index.html',
       // analyze: true,
-      // env: {},
+      // For /account-deletion/. From the terminal, as in the deploy workflow, or from an .env file.
+      // Without them, that page only offers the request by email
+      env: {
+        ...(process.env.VUE_APP_SUPABASE_URL && {
+          VUE_APP_SUPABASE_URL: process.env.VUE_APP_SUPABASE_URL,
+        }),
+        ...(process.env.VUE_APP_SUPABASE_KEY && {
+          VUE_APP_SUPABASE_KEY: process.env.VUE_APP_SUPABASE_KEY,
+        }),
+      },
       // rawDefine: {}
       // ignorePublicFolder: true,
       // minify: false,
@@ -70,7 +80,7 @@ export default defineConfig((/* ctx */) => {
       // extendViteConf (viteConf) {},
       extendViteConf(viteConf) {
         if (viteConf.plugins) {
-          viteConf.plugins.push(svgLoader())
+          viteConf.plugins.push(svgLoader(), staticPages())
         }
       },
       // viteVuePluginOptions: {},

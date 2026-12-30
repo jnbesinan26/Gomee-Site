@@ -20,6 +20,17 @@ jobs:
     runs-on: ubuntu-latest
     
     steps:
+      # Otherwise /account-deletion/ would be published without deletion on the page itself
+      - name: Check the repository variables
+        env:
+          SUPABASE_URL: ${{ vars.VUE_APP_SUPABASE_URL }}
+          SUPABASE_KEY: ${{ vars.VUE_APP_SUPABASE_KEY }}
+        run: |
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_KEY" ]; then
+            echo "::error::Set the repository variables VUE_APP_SUPABASE_URL and VUE_APP_SUPABASE_KEY (Settings > Secrets and variables > Actions > Variables). Nothing was deployed."
+            exit 1
+          fi
+      
       - name: Checkout code
         uses: actions/checkout@v4
       
@@ -41,6 +52,9 @@ jobs:
         run: pnpm run build
         env:
           NODE_ENV: production
+          # Public values, for /account-deletion/. Checked in the first step
+          VUE_APP_SUPABASE_URL: ${{ vars.VUE_APP_SUPABASE_URL }}
+          VUE_APP_SUPABASE_KEY: ${{ vars.VUE_APP_SUPABASE_KEY }}
       
       - name: Setup Pages
         uses: actions/configure-pages@v4

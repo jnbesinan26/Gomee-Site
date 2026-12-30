@@ -142,10 +142,18 @@
           its profile, or email support@gomee.app about a message or a person.
         </p>
         <p>
-          You may delete your account at any time in Menu &gt; Settings. Your account will be
-          deactivated and scheduled for deletion. If you would like your account and associated data
-          deleted sooner, please contact support@gomee.app. You can sign back in to restore it
-          before it is deleted.
+          You may delete your account at any time in Menu &gt; Settings &gt; Delete
+          Account, in Menu &gt; Delete Account while you use your store, or without the
+          App at <a href="/account-deletion/">gomee.app/account-deletion</a>. Your account is locked
+          right away and can't be restored. Most
+          accounts are deleted within minutes. If we need to handle your request by hand,
+          we finish it within 7 days. Our Privacy Policy lists what is deleted and what
+          stays.
+        </p>
+        <p>
+          If an older version of the App deactivated your account, it is not deleted yet.
+          You can sign in to restore it for at least 30 days, or delete it right away.
+          After that, we permanently delete it.
         </p>
       </legal-section>
 

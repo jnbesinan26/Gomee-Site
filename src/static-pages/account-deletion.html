@@ -1,0 +1,127 @@
+<h1>Delete your Gomee account</h1>
+<p>
+  For Gomee (developer: Gomee). You don't need the app. Your account is locked right away and can't
+  be restored. Most accounts are deleted within minutes. If we need to handle your request by hand,
+  we finish it within 7 days. We do that, for example, when photos from an older version of the app
+  have no record of their owner: we check those before we confirm the deletion.
+</p>
+
+<!-- Shown by accountDeletion.ts, because it needs JavaScript -->
+<section id="self-service" hidden aria-live="polite">
+  <h2 id="title" tabindex="-1">Delete it now</h2>
+  <p id="problem" class="problem" role="alert" hidden></p>
+  <p id="message"></p>
+  <form id="confirm" hidden>
+    <label for="confirmation">Type DELETE to confirm</label>
+    <input
+      id="confirmation"
+      autocomplete="off"
+      autocapitalize="characters"
+      spellcheck="false"
+    />
+    <button id="delete" class="button button--danger" disabled>Delete My Account</button>
+  </form>
+  <button id="remove-empty" class="button button--danger" type="button" hidden>
+    Remove the empty account
+  </button>
+  <button id="sign-in" class="button" type="button" hidden>
+    Sign in with Google and delete my account
+  </button>
+  <button id="check" class="button" type="button" hidden>Check Again</button>
+  <button id="done" class="button button--plain" type="button" hidden>Done</button>
+  <div id="another" hidden>
+    <p>
+      Someone else wants to delete an account on this device? Then this device stops showing the
+      progress above. That deletion continues.
+    </p>
+    <button id="delete-another" class="button button--plain" type="button">
+      Delete another account
+    </button>
+  </div>
+  <button id="cancel" class="button button--plain" type="button" hidden>Cancel</button>
+</section>
+
+<section id="email">
+  <h2>Ask us by email</h2>
+  <p>
+    Use this if you can't sign in. Send it from the Google address of your account, so that we know
+    it's yours. We finish your request within 7 days.
+  </p>
+  <a
+    class="button"
+    href="mailto:support@gomee.app?subject=Delete%20my%20Gomee%20account&amp;body=Please%20delete%20my%20Gomee%20account%20and%20its%20data.%0A%0AGoogle%20address%20of%20the%20account%3A%20%0AMy%20name%20in%20Gomee%3A%20%0AMy%20store%27s%20name%2C%20if%20I%20have%20one%3A%20%0A"
+    >Email my deletion request</a
+  >
+  <p>Or write to <strong>support@gomee.app</strong> yourself, and include:</p>
+  <ul>
+    <li>that you want your Gomee account and its data deleted</li>
+    <li>the Google address of the account</li>
+    <li>your name in Gomee, and your store's name if you have one</li>
+  </ul>
+  <p>
+    If you can't send it from that address, tell us. We may ask something to check that the account
+    is yours. Never send a password.
+  </p>
+</section>
+
+<section>
+  <h2>In the app</h2>
+  <ol>
+    <li>Open Gomee and go to Menu.</li>
+    <li>
+      Tap Settings, then Delete Account. While you use your store, Delete Account is in the Menu
+      itself.
+    </li>
+    <li>Type DELETE and tap Delete My Account.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>What is deleted</h2>
+  <ul>
+    <li>Your profile and your sign-in, with your name, email address and picture</li>
+    <li>Your stores, with their details, photos and items</li>
+    <li>The messages and photos you sent, also as a store</li>
+    <li>Your reviews, blocks, store change requests and verification files</li>
+    <li>Your registration for push notifications</li>
+  </ul>
+</section>
+
+<section>
+  <h2>What stays, and why</h2>
+  <ul>
+    <li>
+      The messages other people wrote, because they belong to them. Their chats show you as
+      "Deleted account"
+    </li>
+    <li>
+      Emptied entries for those chats and the messages you sent, without their text or photos. They
+      keep an internal ID and the time, so that the chats keep working, and stay until nobody in the
+      chat has an account any more
+    </li>
+    <li>
+      Reports you made about other stores, without who made them, so that we can still review
+      those stores
+    </li>
+    <li>
+      Minimal records of store changes, verification steps and the deletion itself: internal
+      IDs, steps and times, and possibly a note by our staff. The deletion record loses your
+      account ID after 30 days
+    </li>
+    <li>
+      Logs and push notification history at our service providers, and any backups we make. They can
+      still hold some of your data, such as your email address or the text of a message, for a
+      limited time
+    </li>
+    <li>Emails you sent to support, until we delete them</li>
+  </ul>
+  <p>
+    If a law requires us to keep certain information longer, we keep only that information, for as
+    long as the law requires. Our
+    <a href="/privacy-policy/#account-deletion">Privacy Policy</a> has the full list.
+  </p>
+  <p>
+    If you bought a subscription in an earlier version of Gomee, cancel it in your device's app
+    store. Deleting your account doesn't cancel it.
+  </p>
+</section>
