@@ -37,9 +37,7 @@
             View business information such as category, opening hours, contact number, and items
           </li>
           <li>Browse the map without signing in</li>
-          <li>
-            Communicate with vendors through in-app messaging, as a guest or with a Google account
-          </li>
+          <li>Communicate with vendors through in-app messaging, with a Google account</li>
           <li>Block accounts and report stores</li>
           <li>For vendors: set up a store, manage its details, and chat with customers</li>
         </ul>
@@ -53,10 +51,9 @@
           of mobile applications.
         </p>
         <p>
-          You can browse the map without signing in. To message a store, you can use guest access
-          (no registration required) or a Google account. Setting up a store requires signing in
-          with Google, and each Google account can have one store. When you sign in or use the App,
-          you agree to:
+          You can browse the map without signing in. Messaging a store and setting up a store
+          require signing in with Google, and each Google account can have one store. When you sign
+          in or use the App, you agree to:
         </p>
         <ul>
           <li>Provide accurate, complete, and current information</li>
@@ -147,9 +144,8 @@
         <p>
           You may delete your account at any time in Menu &gt; Settings. Your account will be
           deactivated and scheduled for deletion. If you would like your account and associated data
-          deleted sooner, please contact support@gomee.app. If you use Google, you can sign back in
-          to restore it before it is deleted. Guest accounts cannot be restored, and logging out of
-          a guest account ends it.
+          deleted sooner, please contact support@gomee.app. You can sign back in to restore it
+          before it is deleted.
         </p>
       </legal-section>
 
