@@ -57,6 +57,13 @@
             an Items list (up to 20 items, each with a title and a photo)
           </li>
           <li>
+            <strong>Requested Store Changes:</strong> When you ask to change your store's name,
+            category, map location, street address, or contact number, we save the change you asked
+            for, the details before it, and the decision with its reason, our notes, and the date of
+            each step. Gomee's administrators review each request. The change becomes public only
+            after they approve it
+          </li>
+          <li>
             <strong>Safety Information:</strong> Accounts you block, and stores you report with the
             reason you choose or describe
           </li>
@@ -87,7 +94,8 @@
           </li>
           <li>
             <strong>Store Location:</strong> If you set up a store, the location you choose for it
-            is saved and is public
+            is saved and is public. If you ask to change it later, the new location is saved, but it
+            becomes public only after Gomee approves it
           </li>
         </ul>
 
@@ -103,7 +111,7 @@
           </li>
           <li>
             <strong>Push Notification Tokens:</strong> On mobile, a device token used to send you
-            notifications about new messages
+            notifications about new messages and about decisions on changes to your store details
           </li>
         </ul>
       </legal-section>
@@ -116,12 +124,16 @@
           <li>Show your position and nearby stores on the map using GPS and Mapbox</li>
           <li>Enable messaging with photos between users and vendors</li>
           <li>Maintain user accounts, profiles, and store listings</li>
+          <li>Review requested changes to store details before they become public</li>
           <li>Show online status, typing, and seen indicators</li>
         </ul>
 
         <h4>Communication and Notifications</h4>
         <ul>
-          <li>Send push notifications about new chat messages on mobile</li>
+          <li>
+            Send push notifications on mobile about new chat messages and about decisions on changes
+            to your store details
+          </li>
           <li>Enable real-time messaging and status updates</li>
         </ul>
 
@@ -162,8 +174,8 @@
             store lookups, and user online/offline status
           </li>
           <li>
-            <strong>Supabase:</strong> Primary database for user accounts, store listings, messages,
-            blocks, reports, and real-time functionality
+            <strong>Supabase:</strong> Primary database for user accounts, store listings, requested
+            store changes, messages, blocks, reports, and real-time functionality
           </li>
           <li>
             <strong>Mapbox:</strong> Maps, and location search when setting a store's location.
@@ -175,7 +187,9 @@
           </li>
           <li>
             <strong>OneSignal:</strong> Push notifications on mobile. OneSignal receives your
-            internal user ID, your device push token, and the sender's name and message text
+            internal user ID, your device push token, and the sender's name and message text. For a
+            decision on a change to your store details, it receives the store's internal ID, the
+            request's internal ID, and whether the change was approved, not the details or the reason
           </li>
           <li>
             <strong>RevenueCat:</strong> Subscription management on mobile. It receives your
@@ -208,7 +222,10 @@
         <ul>
           <li>Show your current position on the map</li>
           <li>Find nearby stores and refresh them as you move</li>
-          <li>Set your store's location, if you choose to use your current location</li>
+          <li>
+            Set your store's location, or ask to change it, if you choose to use your current
+            location
+          </li>
         </ul>
         <p>
           <strong
@@ -240,8 +257,9 @@
         </ul>
         <p>
           Your GPS position is used live and is not saved to your account, and we do not keep a
-          location history. A store's location is kept with its listing. Deleted messages are hidden
-          from the chat, but the record is kept.
+          history of it. A store's location is kept with its listing. If you ask to change it, the
+          request keeps both the old and the new location. Deleted messages are hidden from the
+          chat, but the record is kept.
         </p>
         <p>
           When you delete your account, it will be deactivated and scheduled for deletion. If you
@@ -250,13 +268,21 @@
           deleted. Guest accounts cannot be restored, and logging out of a guest account ends it and
           your access to its chats.
         </p>
+        <p>
+          Requested store changes, the details before them, the reasons and our notes are kept even
+          after the store or your account is deleted. Email support@gomee.app to ask us to remove
+          them. We keep a minimal record of each step: internal IDs, what happened and when.
+        </p>
       </legal-section>
 
       <legal-section title="Your Rights and Choices">
         <h4>Account Control</h4>
         <ul>
           <li>Update your name and profile picture in Menu &gt; Settings</li>
-          <li>Update or delete your store in Menu &gt; My Store</li>
+          <li>
+            Update or delete your store in Menu &gt; My Store. Changes to its name, category,
+            location, street address, or contact number need our approval first
+          </li>
           <li>Switch between your personal account and your store in the Menu</li>
           <li>Edit or delete your own messages, and delete conversations</li>
           <li>
