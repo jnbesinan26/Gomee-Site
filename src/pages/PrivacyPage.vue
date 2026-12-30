@@ -184,6 +184,10 @@
             decision on a change to your store details, it receives the store's internal ID, the
             request's internal ID, and whether the change was approved, not the details or the reason
           </li>
+          <li>
+            <strong>Google and Apple:</strong> Delivery of push notifications to your device. They
+            receive your device push token and the content of the notification
+          </li>
         </ul>
 
         <h4>Legal Requirements</h4>
