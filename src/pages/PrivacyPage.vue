@@ -37,12 +37,11 @@
           <li>
             <strong>Account Information (Google Sign-In):</strong> When you sign in with Google, we
             save your name and email address. Google also provides your profile picture to our
-            sign-in service
+            sign-in service, Supabase
           </li>
           <li>
-            <strong>Guest Access:</strong> You can browse the map without signing in, and message
-            stores by choosing guest access. A display name such as Guest_1234 is generated
-            automatically — no email or password is required
+            <strong>Without Signing In:</strong> You can browse the map and view stores. Messaging a
+            store requires signing in with Google
           </li>
           <li>
             <strong>Profile Information:</strong> The name and profile picture you set in the App
@@ -67,11 +66,6 @@
             <strong>Safety Information:</strong> Accounts you block, and stores you report with the
             reason you choose or describe
           </li>
-          <li>
-            <strong>Subscription Information:</strong> Nothing is sold in the App at present. On
-            mobile, our subscription provider still receives your internal Gomee ID, and would show
-            us the status of any existing subscription
-          </li>
         </ul>
 
         <p>
@@ -85,7 +79,7 @@
         <ul>
           <li>
             <strong>Current Location:</strong> Real-time GPS coordinates, used to show your position
-            on the map and to look up nearby stores through Firebase. We do not save your GPS
+            on the map and to look up nearby stores through Supabase. We do not save your GPS
             position to your account
           </li>
           <li>
@@ -150,18 +144,19 @@
         <h4>With Other Users</h4>
         <ul>
           <li>
-            Your profile information (name, profile picture), online status, and messages are
-            visible to the people you chat with
+            Your messages are visible to the people you chat with. Your name and profile picture are
+            shown to them, and your profile information may be publicly accessible, even where the
+            App does not display it
           </li>
+          <li>Your online status is visible to signed-in users only</li>
           <li>
-            When someone opens your store, or a store you messaged opens your chat, the App loads
-            your account record. It can include your email address and device identifier, although
-            the App does not display them
+            When a store you messaged opens your chat, the App loads your account record. It can
+            include your email address and device identifier, although the App does not display them
           </li>
           <li>
             Store information (name, category, description, images, items, location, street address,
-            hours, contact number) and the owner's online status may be publicly accessible, even
-            where the App does not currently display it
+            hours, contact number) may be publicly accessible, even where the App does not currently
+            display it
           </li>
           <li>Deleting a message hides it for everyone in the chat, but we keep the record</li>
         </ul>
@@ -169,13 +164,11 @@
         <h4>Service Providers</h4>
         <p>We share information with third-party service providers who help us operate our App:</p>
         <ul>
+          <li><strong>Google:</strong> Sign-in with your Google account</li>
           <li>
-            <strong>Firebase (Google):</strong> User authentication, store map locations, nearby
-            store lookups, and user online/offline status
-          </li>
-          <li>
-            <strong>Supabase:</strong> Primary database for user accounts, store listings, requested
-            store changes, messages, blocks, reports, and real-time functionality
+            <strong>Supabase:</strong> User authentication, and primary database for user accounts,
+            store listings, requested store changes, store map locations, nearby store lookups,
+            messages, blocks, reports, user online/offline status, and real-time functionality
           </li>
           <li>
             <strong>Mapbox:</strong> Maps, and location search when setting a store's location.
@@ -190,10 +183,6 @@
             internal user ID, your device push token, and the sender's name and message text. For a
             decision on a change to your store details, it receives the store's internal ID, the
             request's internal ID, and whether the change was approved, not the details or the reason
-          </li>
-          <li>
-            <strong>RevenueCat:</strong> Subscription management on mobile. It receives your
-            internal Gomee ID, although nothing is sold in the App at present
           </li>
         </ul>
 
@@ -264,9 +253,7 @@
         <p>
           When you delete your account, it will be deactivated and scheduled for deletion. If you
           would like your account and associated data deleted sooner, please contact
-          support@gomee.app. If you use Google, you can sign back in to restore it before it is
-          deleted. Guest accounts cannot be restored, and logging out of a guest account ends it and
-          your access to its chats.
+          support@gomee.app. You can sign back in to restore it before it is deleted.
         </p>
         <p>
           Requested store changes, the details before them, the reasons and our notes are kept even
