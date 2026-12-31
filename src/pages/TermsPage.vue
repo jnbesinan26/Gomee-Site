@@ -37,7 +37,7 @@
             View business information such as category, opening hours, contact number, and items
           </li>
           <li>Browse the map without signing in</li>
-          <li>Communicate with vendors through in-app messaging, with a Google account</li>
+          <li>Communicate with vendors through in-app messaging when signed in</li>
           <li>Block accounts and report stores</li>
           <li>For vendors: set up a store, manage its details, and chat with customers</li>
         </ul>
@@ -52,8 +52,8 @@
         </p>
         <p>
           You can browse the map without signing in. Messaging a store and setting up a store
-          require signing in with Google, and each Google account can have one store. When you sign
-          in or use the App, you agree to:
+          require signing in, and each account can have one store. When you sign in or use
+          the App, you agree to:
         </p>
         <ul>
           <li>Provide accurate, complete, and current information</li>

@@ -35,13 +35,14 @@
         <p>We collect information you provide directly to us:</p>
         <ul>
           <li>
-            <strong>Account Information (Google Sign-In):</strong> When you sign in with Google, we
-            save your name and email address. Google also provides your profile picture to our
-            sign-in service, Supabase
+            <strong>Account Information (Google or Apple Sign-In):</strong> When you sign in with
+            Google or Apple, we save your name and email address. With Apple, you can hide your
+            email address, and we then receive a relay address. Google also provides your profile
+            picture to our sign-in service, Supabase
           </li>
           <li>
             <strong>Without Signing In:</strong> You can browse the map and view stores. Messaging a
-            store requires signing in with Google
+            store requires signing in
           </li>
           <li>
             <strong>Profile Information:</strong> The name and profile picture you set in the App
@@ -165,7 +166,10 @@
         <h4>Service Providers</h4>
         <p>We share information with third-party service providers who help us operate our App:</p>
         <ul>
-          <li><strong>Google:</strong> Sign-in with your Google account</li>
+          <li>
+            <strong>Google and Apple:</strong> Sign-in with your Google account, or with your Apple
+            account on iPhone and iPad
+          </li>
           <li>
             <strong>Supabase:</strong> User authentication, and primary database for user accounts,
             store listings, requested store changes, store map locations, nearby store lookups,
@@ -238,7 +242,7 @@
         <p>We take these measures to protect your information:</p>
         <ul>
           <li>Data is encrypted in transit</li>
-          <li>Sign-in is handled by Google, so we never receive your Google password</li>
+          <li>Sign-in is handled by Google or Apple, so we never receive your password</li>
         </ul>
         <p>
           However, no system is 100% secure. We cannot guarantee the absolute security of your
@@ -270,7 +274,9 @@
           You can delete your account in Menu &gt; Settings &gt; Delete Account, or in
           Menu &gt; Delete Account while you use your store. You can also do it without
           the App at <a href="/account-deletion/">gomee.app/account-deletion</a>, or email
-          support@gomee.app from the Google address of your account.
+          support@gomee.app from the email address of your account. If you hid your
+          email address with Apple, delete your account in the App, or contact us if you
+          can't.
         </p>
         <p>
           Your account is locked right away and can't be restored. Most accounts are

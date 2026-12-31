@@ -341,7 +341,7 @@ const showState = (state: string, request: DeletionRequest, isSettled: boolean):
   if (state === 'completed') {
     show(
       'Account Deleted',
-      'Your account has been permanently deleted. If you sign in with the same Google account again, you start with a new, empty account.',
+      'Your account has been permanently deleted. If you sign in again, you start with a new, empty account. If you used Sign in with Apple, you can also remove Gomee in your Apple account settings.',
       ['done'],
     );
     return false;

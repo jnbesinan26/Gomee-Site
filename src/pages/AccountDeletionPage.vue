@@ -17,7 +17,11 @@
           <p class="q-mt-md q-mb-none">
             You can also email us at
             <a href="mailto:support@gomee.app" class="text-info">support@gomee.app</a> from the
-            Google address of your account. We finish your request within 7 days.
+            email address of your account. We finish your request within 7 days.
+          </p>
+          <p class="q-mt-md q-mb-none">
+            If you sign in to Gomee with Apple, delete your account in the app: Menu, Settings, Delete
+            Account. If you can't, contact us at the address above.
           </p>
         </q-card-section>
       </q-card>
