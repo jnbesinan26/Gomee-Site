@@ -3,7 +3,7 @@
     <base-container>
       <div class="text-center q-mb-xl">
         <h1 class="text-weight-bold text-primary q-mb-none">Privacy Policy</h1>
-        <small class="text-grey-7">Last updated: December 30, 2026</small>
+        <small class="text-grey-7">Last updated: January 1, 2027</small>
       </div>
 
       <legal-section title="Privacy Policy Summary">
@@ -62,6 +62,10 @@
             for, the details before it, and the decision with its reason, our notes, and the date of
             each step. Gomee's administrators review each request. The change becomes public only
             after they approve it
+          </li>
+          <li>
+            <strong>Suspensions:</strong> If we suspend your account or store, we save the reason,
+            the start and end, our notes, and which administrator decided
           </li>
           <li>
             <strong>Safety Information:</strong> Accounts you block, and stores you report with the
@@ -264,8 +268,9 @@
         <p>
           If you delete only your store, we keep a small internal record that it was yours,
           with internal IDs and the time, so that its messages are deleted with your
-          account. That record is deleted with your account too. Until then, customers can
-          still see the chat with that store, including the messages it sent.
+          account. If that store was ever suspended, we also keep its name and the record of
+          those suspensions. All of this is deleted with your account too. Until then,
+          customers can still see the chat with that store, including the messages it sent.
         </p>
       </legal-section>
 
@@ -292,6 +297,10 @@
           <li>Your reviews and blocks</li>
           <li>
             Your store change requests, with the details before them, the reasons and
+            our notes
+          </li>
+          <li>
+            The records of any suspension of your account or stores, with the reasons and
             our notes
           </li>
           <li>Your verification files</li>
